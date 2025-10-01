@@ -1,0 +1,34 @@
+body {
+  font-family: sans-serif;
+  background-color: #f4f4f4;
+}
+
+.judul-utama {
+  color: #333;
+  text-align: center;
+  border-bottom: 2px solid orange;
+}
+
+.kotak-informasi {
+  width: 80%;
+  margin: 20px;
+  padding: 15px;
+  border: 1px solid#ccc;
+  background-color: white;
+}
+
+.daftar-keahlian {
+  list-style: none;
+  display: flex;
+  padding: 0;
+  margin: 0;
+}
+
+.keahlian-item {
+  margin-right: 20px;
+}
+
+.keahlian-item a {
+  text-decoration: none;
+  color: darkblue;
+}
